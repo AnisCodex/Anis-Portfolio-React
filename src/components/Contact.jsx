@@ -7,7 +7,7 @@ const personal = {
   phone: '+91-6002566386',
   location: 'Bengaluru, Karnataka, India',
   github: 'https://github.com/AnisCodex',
-  linkedin: 'https://www.linkedin.com/in/anisur-rahman2003/',
+  linkedin: 'https://www.linkedin.com/in/anis-rahman2003/',
 }
 
 export default function Contact() {
